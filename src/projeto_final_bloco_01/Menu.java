@@ -3,6 +3,8 @@ package projeto_final_bloco_01;
 import java.util.InputMismatchException;
 import java.util.Scanner;
 
+import projeto_final_bloco_01.model.Calca;
+import projeto_final_bloco_01.model.Camiseta;
 import projeto_final_bloco_01.util.Cores;
 
 public class Menu {
@@ -13,6 +15,12 @@ public class Menu {
 		
 		
 			int opcao;
+						
+			Calca c1 = new Calca(1, "Calça Jeans", 1, 300.00f, 42);
+			c1.visualizar();
+			
+			Camiseta ca1 = new Camiseta(2, "Camiseta Bandas", 2, 69.90f, "Preta");
+			ca1.visualizar();
 			
 			// Laço de repetição que mantém o menu rodando até a opção sair ser acionada								
 			while (true) {
@@ -99,6 +107,11 @@ public class Menu {
 
 }
 		
+		private static void criarProdutosTeste() {
+			// TODO Auto-generated method stub
+			
+		}
+
 		// Exibe informações sobre o projeto e a pessoa desenvolvedora
 		public static void sobre() {
 			System.out.println(Cores.TEXT_RED_BOLD_BRIGHT + Cores.ANSI_BLACK_BACKGROUND + "**********************************************");
@@ -116,6 +129,8 @@ public class Menu {
 			leia.nextLine();
 		
 		}
+		
+
 }
 			
 		
