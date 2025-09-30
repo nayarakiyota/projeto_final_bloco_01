@@ -58,7 +58,7 @@ Além de servir como um simulador funcional, o projeto oferece uma base prática
 
 
 
-## 4. Tela Inicial do Sistema - Menu
+## 3. Tela Inicial do Sistema - Menu
 
 <br />
 
@@ -69,7 +69,7 @@ Além de servir como um simulador funcional, o projeto oferece uma base prática
 
 <br />
 
-## 5. Requisitos
+## 4. Requisitos
 
 <br />
 
@@ -80,16 +80,16 @@ Para executar os códigos localmente, você precisará de:
 
 <br />
 
-## 6. Como Executar o projeto no Eclipse/STS
+## 5. Como Executar o projeto no Eclipse/STS
 
 <br />
 
-### 6.1. Importando o Projeto
+### 5.1. Importando o Projeto
 
 1. Clone o repositório do Projeto [Projeto Final](https://github.com/nayarakiyota/projeto_final_bloco_01) dentro da pasta do *Workspace* do Eclipse/STS
 
 ```bash
-git clone https://github.com/rafaelq80/conta_bancaria_t82.git
+git clone https://github.com/nayarakiyota/projeto_final_bloco_01.git
 ```
 
 2. **Abra o Eclipse/STS** e selecione a pasta do *Workspace* onde você clonou o repositório do projeto
@@ -101,7 +101,7 @@ git clone https://github.com/rafaelq80/conta_bancaria_t82.git
 
 <br />
 
-### 6.2. Executando o projeto
+### 5.2. Executando o projeto
 
 1. Na guia **Package Explorer**, localize o Projeto Conta Bancária
 2. Abra a **Classe Menu**
@@ -111,7 +111,7 @@ git clone https://github.com/rafaelq80/conta_bancaria_t82.git
 
 <br />
 
-## 7. Contribuição
+## 6. Contribuição
 
 <br />
 
@@ -123,7 +123,7 @@ Este repositório é parte de um projeto educacional, mas contribuições são s
 
 <br />
 
-##  8. Contato
+##  7. Contato
 
 <br />
 
