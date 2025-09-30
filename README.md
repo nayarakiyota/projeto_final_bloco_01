@@ -1,0 +1,131 @@
+# Projeto E-commerce  - Java
+
+<br />
+
+<div align="center">
+	<img src="https://i.imgur.com/IaD4lwg.png" title="source: imgur.com" width="35%"/>
+</div>
+
+<br />
+
+<div align="center">
+  <img src="https://img.shields.io/github/languages/top/rafaelq80/aulas_java_t82?style=flat-square" />
+  <img src="https://img.shields.io/github/repo-size/rafaelq80/aulas_java_t82?style=flat-square" />
+  <img src="https://img.shields.io/github/languages/count/rafaelq80/aulas_java_t82?style=flat-square" />
+  <img src="https://img.shields.io/github/last-commit/rafaelq80/aulas_java_t82?style=flat-square" />
+  <img src="https://img.shields.io/github/issues/rafaelq80/aulas_java_t82?style=flat-square" />
+  <img src="https://img.shields.io/github/issues-pr/rafaelq80/aulas_java_t82?style=flat-square" />
+</div>
+
+
+------
+
+<br />
+
+## 1. Descrição
+
+<br />
+
+
+O **Projeto E-commerce** é um sistema de gestão projetado para simular e administrar operações de uma loja de roupas. Oferece funcionalidades como **cadastro**, **consulta**, **atualização** e **remoção** de produtos.
+
+O sistema organiza as informações dos produtos — incluindo nome, id, quantidade, categoria e preço — Seu principal objetivo é automatizar e simplificar o gerenciamento de um e-commerce.
+
+Este projeto, desenvolvido em **Java**, foca no estudo e aplicação dos conceitos de **Programação Orientada a Objetos (POO)**, incluindo:
+
+- Classes e Objetos;
+- Atributos e Métodos;
+- Modificadores de Acesso;
+- Herança e Polimorfismo;
+- Classes Abstratas;
+- Interfaces.
+
+Além de servir como um simulador funcional, o projeto oferece uma base prática para compreender os princípios fundamentais da POO aplicados a um cenário realista.
+
+<br />
+
+## 2. Funcionalidades do Projeto
+
+<br />
+
+1. **Cadastrar Produto:** Cria um novo produto especificando nome, quantidade, categoria, preço e propriedades específicas conforme o tipo do produto. A id do produto é gerada automaticamente.
+2. **Listar todos os Produtos:** Lista todos os produtos cadastrados no sistema.
+3. **Consultar um Produto pelo número:** Encontra um produto pelo número.
+4. **Editar Produto:** Permite atualizar os dados de um produto existente a partir do número.
+5. **Excluir Produto:** Remove um Produto específico com base no número.
+
+<br />
+
+
+
+## 4. Tela Inicial do Sistema - Menu
+
+<br />
+
+<p align="center">
+  <img src="./images/Menu.png" alt="Menu Principal do E-commerce" width="600"/>
+</p>
+
+
+<br />
+
+## 5. Requisitos
+
+<br />
+
+Para executar os códigos localmente, você precisará de:
+
+- [Java JDK 17+](https://www.oracle.com/java/technologies/javase/jdk17-archive-downloads.html)
+- [Eclipse](https://eclipseide.org/) ou [STS](https://spring.io/tools)
+
+<br />
+
+## 6. Como Executar o projeto no Eclipse/STS
+
+<br />
+
+### 6.1. Importando o Projeto
+
+1. Clone o repositório do Projeto [Projeto Final](https://github.com/nayarakiyota/projeto_final_bloco_01) dentro da pasta do *Workspace* do Eclipse/STS
+
+```bash
+git clone https://github.com/rafaelq80/conta_bancaria_t82.git
+```
+
+2. **Abra o Eclipse/STS** e selecione a pasta do *Workspace* onde você clonou o repositório do projeto
+3. No menu superior do Eclipse/STS, clique na opção: **File 🡲 Import...**
+4. Na janela **Import**, selecione a opção: **General 🡲 Existing Projects into Workspace** e clique no botão **Next**
+5. Na janela **Import Projects**, no item **Select root directory**, clique no botão **Browse...** e selecione a pasta do Workspace onde você clonou o repositório do projeto
+6. O Eclipse/STS reconhecerá automaticamente o projeto
+7. Marque o Projeto Conta Bancária no item **Projects** e clique no botão **Finish** para concluir a importação
+
+<br />
+
+### 6.2. Executando o projeto
+
+1. Na guia **Package Explorer**, localize o Projeto Conta Bancária
+2. Abra a **Classe Menu**
+3. Clique no botão **Run** <img src="https://i.imgur.com/MtBQjUp.png" title="source: imgur.com" width="3%"/> para executar a aplicação
+4. Caso seja perguntado qual é o tipo do projeto, selecione a opção **Java Application**
+5. O console exibirá o menu do Projeto.
+
+<br />
+
+## 7. Contribuição
+
+<br />
+
+Este repositório é parte de um projeto educacional, mas contribuições são sempre bem-vindas! Caso tenha sugestões, correções ou melhorias, fique à vontade para:
+
+- Criar uma **issue**
+- Enviar um **pull request**
+- Compartilhar com colegas que estejam aprendendo Java!
+
+<br />
+
+##  8. Contato
+
+<br />
+
+Desenvolvido por [**Nayara**](https://github.com/nayarakiyota)
+Para dúvidas, sugestões ou colaborações, entre em contato via GitHub ou abra uma issue.
